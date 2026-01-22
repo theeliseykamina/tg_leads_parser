@@ -1,0 +1,538 @@
+# sources.yaml - Конфигурация источников для парсинга
+# Формат:
+#   - id: уникальный идентификатор (для логов/отчётов)
+#     identifier: username чата или ссылка
+#     jk: название ЖК (или null)
+#     category: категория (ЖК/mortgage/general)
+#     source_type: group|discussion|channel
+#     topic_id: ID топика для форум-групп (или null)
+#     active: true/false
+
+sources:
+  - id: vitebskij_park_main
+    identifier: vitebskij_park
+    jk: Витебский парк
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: endfield
+    identifier: zk_ehndfild
+    jk: Эндфилд
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: dreamline_main
+    identifier: zhk_dreamline
+    jk: Dreamline
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: svetlana_park
+    identifier: svetlana_park_zhk
+    jk: Светлана Парк
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: aristokrat
+    identifier: aristokratsetl
+    jk: Аристократ
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: praim_primorskiy
+    identifier: praimprimorskiy
+    jk: Прайм Приморский
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: gorod_zvezd_1
+    identifier: zhk_gorod_zvezd
+    jk: Город звёзд
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: gorod_zvezd_9
+    identifier: zhk_gorod_zvezd
+    jk: Город звёзд
+    category: ЖК
+    source_type: group
+    topic_id: 9
+    active: true
+
+  - id: dvorcovyi_fasad
+    identifier: dvorcovyi_fasad
+    jk: Дворцовый фасад
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: sungorod
+    identifier: sungorod
+    jk: Солнечный город
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: solnechnij_gorod_topic
+    identifier: solnecnij_gorod
+    jk: Солнечный город
+    category: ЖК
+    source_type: group
+    topic_id: 83064
+    active: true
+
+  - id: paradnyj_ansambl
+    identifier: ZHKParadnyjansambl
+    jk: Парадный ансамбль
+    category: ЖК
+    source_type: group
+    topic_id: 46978
+    active: true
+
+  - id: pulse_premier
+    identifier: Pulse_Premier
+    jk: Pulse Premier
+    category: ЖК
+    source_type: group
+    topic_id: 1682
+    active: true
+
+  - id: novyj_moskovskij
+    identifier: jk_novmosk
+    jk: Новый Московский
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: zoom_na_neve
+    identifier: zoomnanevespb
+    jk: Zoom на Неве
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: up_kvartal_voroncovskij
+    identifier: UPkvartalvoroncovskii
+    jk: АП квартал Воронцовский
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: sertolovo_park
+    identifier: sertolovo_park
+    jk: Сертолово Парк
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: senat_spb
+    identifier: jksenatspb
+    jk: Сенат в Московском
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: senat_moskovskom
+    identifier: senat_v_moskovskom
+    jk: Сенат в Московском
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: yuntolovo
+    identifier: yuntolovososedi
+    jk: Юнтолово
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: glorax_zanevskij
+    identifier: gloraxcity
+    jk: Glorax Заневский
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: glorax_vaska
+    identifier: kruzenshterna13
+    jk: Glorax Васька
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: bolshaya_ohta
+    identifier: lsrbolshayaohta
+    jk: Большая Охта
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: zarechnyj_park_1
+    identifier: zarechnyy_park
+    jk: Заречный Парк
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: zarechnyj_park_8
+    identifier: Zarechny_park_8
+    jk: Заречный Парк
+    category: ЖК
+    source_type: group
+    topic_id: 19
+    active: true
+
+  - id: tallinskij_park
+    identifier: jk_tallinskiy_park
+    jk: Таллинский Парк
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: yaninskij_les_1
+    identifier: YAniLes
+    jk: Янинский лес
+    category: ЖК
+    source_type: group
+    topic_id: 12444
+    active: true
+
+  - id: yaninskij_les_main
+    identifier: YAniLes
+    jk: Янинский лес
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: lermontovskij_1
+    identifier: lermontovskiy
+    jk: Лермонтовский 54
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: lermontovskij_11672
+    identifier: lermontovskiy
+    jk: Лермонтовский 54
+    category: ЖК
+    source_type: group
+    topic_id: 11672
+    active: true
+
+  - id: lermontovskij_11674
+    identifier: lermontovskiy
+    jk: Лермонтовский 54
+    category: ЖК
+    source_type: group
+    topic_id: 11674
+    active: true
+
+  - id: lermontovskij_11676
+    identifier: lermontovskiy
+    jk: Лермонтовский 54
+    category: ЖК
+    source_type: group
+    topic_id: 11676
+    active: true
+
+  - id: lermontovskij_11681
+    identifier: lermontovskiy
+    jk: Лермонтовский 54
+    category: ЖК
+    source_type: group
+    topic_id: 11681
+    active: true
+
+  - id: kronfort_centralnyj
+    identifier: zhk_cronfort_centralnyy
+    jk: Кронфорт Центральный
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: bolshoj_67_1
+    identifier: bolshoy_67
+    jk: Большой 67
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: bolshoj_67_2
+    identifier: GKbolshoy67
+    jk: Большой 67
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: chernaya_rechka_41
+    identifier: zhchernayarechka41
+    jk: Чёрная речка 41
+    category: ЖК
+    source_type: group
+    topic_id: 622
+    active: true
+
+  - id: bakunina_33_1
+    identifier: jkbakunina33
+    jk: Бакунина 33
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: bakunina_33_4
+    identifier: jkbakunina33
+    jk: Бакунина 33
+    category: ЖК
+    source_type: group
+    topic_id: 4
+    active: true
+
+  - id: civilizaciya_na_neve_1
+    identifier: CiviNaNeve
+    jk: Цивилизация на Неве
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: civilizaciya_na_neve_2
+    identifier: CiviNeva
+    jk: Цивилизация на Неве
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: civilizaciya_na_neve_17727
+    identifier: CiviNeva
+    jk: Цивилизация на Неве
+    category: ЖК
+    source_type: group
+    topic_id: 17727
+    active: true
+
+  - id: civilizaciya_na_neve_17725
+    identifier: CiviNeva
+    jk: Цивилизация на Неве
+    category: ЖК
+    source_type: group
+    topic_id: 17725
+    active: true
+
+  - id: monodom_line
+    identifier: jk_monodom_line
+    jk: Monodom Line
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: kollekcionnyj_dom_1919
+    identifier: JKcollectionhouse
+    jk: Коллекционный дом 1919
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: avant_1
+    identifier: zhk_avant_spb
+    jk: Авант
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: avant_2
+    identifier: avant_zhk_spb
+    jk: Авант
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: 17_liniya
+    identifier: zhk_17_liniya
+    jk: 17 линия
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: astra_marin
+    identifier: jk_AstraMarine
+    jk: Астра Марин
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: zhivi_v_rybackom
+    identifier: zhk_zhivivrybackom
+    jk: Живи в Рыбацком
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: novoe_kolpino_1
+    identifier: novoe_kolpino_zhk
+    jk: Новое Колпино
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: novoe_kolpino_2
+    identifier: novoekolpino
+    jk: Новое Колпино
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: novoe_kolpino_4849
+    identifier: novoekolpino
+    jk: Новое Колпино
+    category: ЖК
+    source_type: group
+    topic_id: 4849
+    active: true
+
+  - id: sandej
+    identifier: sandey_zhk
+    jk: Сандэй
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
+
+  - id: polis_primorskij_1
+    identifier: zhk_polis_primorskiy
+    jk: Полис Приморский
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: polis_primorskij_18942
+    identifier: zhk_polis_primorskiy
+    jk: Полис Приморский
+    category: ЖК
+    source_type: group
+    topic_id: 18942
+    active: true
+
+  - id: polis_primorskij_2_1
+    identifier: primorskii2
+    jk: Полис Приморский
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: polis_primorskij_2_1845
+    identifier: primorskii2
+    jk: Полис Приморский
+    category: ЖК
+    source_type: group
+    topic_id: 1845
+    active: true
+
+  - id: cvetnoj_gorod_1
+    identifier: colorcitylive
+    jk: Цветной город
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: cvetnoj_gorod_55167
+    identifier: colorcitylive
+    jk: Цветной город
+    category: ЖК
+    source_type: group
+    topic_id: 55167
+    active: true
+
+  - id: aerositi_1
+    identifier: aerocity_spb
+    jk: Аэросити
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: aerositi_14844
+    identifier: aerocity_spb
+    jk: Аэросити
+    category: ЖК
+    source_type: group
+    topic_id: 14844
+    active: true
+
+  - id: aerositi_14841
+    identifier: aerocity_spb
+    jk: Аэросити
+    category: ЖК
+    source_type: group
+    topic_id: 14841
+    active: true
+
+  - id: aerositi_14846
+    identifier: aerocity_spb
+    jk: Аэросити
+    category: ЖК
+    source_type: group
+    topic_id: 14846
+    active: true
+
+  - id: shkiperskij_19
+    identifier: shkiperskiy
+    jk: Шкиперский 19
+    category: ЖК
+    source_type: group
+    topic_id: 1
+    active: true
+
+  - id: saan
+    identifier: zhk_saan_spb
+    jk: Саан
+    category: ЖК
+    source_type: group
+    topic_id: null
+    active: true
